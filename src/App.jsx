@@ -2,23 +2,23 @@ import React, { useState, useEffect } from 'react';
 import './App.css';
 
 const App = () => {
-  // Static project data with GitHub links completely removed
+  // Static project data with GitHub links and Client Names completely removed
   const [projects, setProjects] = useState([
     {
       id: 1,
-      title: "Samsung — Digital Commerce & Catalog",
+      title: "Enterprise E-Commerce & Catalog Platform",
       tech_stack: "Spring Boot • Kafka • Redis • MongoDB",
       description: "Developed microservices for product discovery, search, and catalog synchronization. Implemented Redis caching for frequent searches and integrated Kafka for asynchronous updates."
     },
     {
       id: 2,
-      title: "Expedia — Hotel Booking & Reservation",
+      title: "Global Hospitality & Booking Engine",
       tech_stack: "Java 8+ • Spring Boot • Hibernate • Docker",
       description: "Built REST APIs for hotel search, room availability, and reservations. Accelerated lookups using Redis and managed reservation events via asynchronous Kafka producers and consumers."
     },
     {
       id: 3,
-      title: "Billing & Inventory POS (Legacy)",
+      title: "Retail Billing & Inventory POS",
       tech_stack: "Spring Boot • React • AWS S3",
       description: "Engineered a RESTful web application processing high-concurrency transactions with sub-200ms latency. Integrated transactional payment gateways and automated receipt generation."
     }
@@ -67,7 +67,7 @@ const App = () => {
           <a href="#work" className="menu-quadrant bottom-border" onClick={toggleMenu}>
             <span className="quad-subtext">03 PROJECTS <span className="arrow">-&gt;</span></span>
             <h2 className="quad-title">WORK</h2>
-            <span className="quad-desc">Samsung • Expedia • TapQwik</span>
+            <span className="quad-desc">E-Commerce • Hospitality • POS</span>
           </a>
 
           <a href="#skills" className="menu-quadrant right-border" onClick={toggleMenu}>
@@ -140,7 +140,7 @@ const App = () => {
           </p>
 
           <div className="tags-container">
-            <div className="sticker tag-1">3.7 YRS EXPERIENCE ↗</div>
+            <div className="sticker tag-1">4.2 YRS EXPERIENCE ↗</div>
             <div className="sticker tag-2">SPRING BOOT EXPERT ↗</div>
             <div className="sticker tag-3">KAFKA & REDIS SCALING</div>
             <div className="sticker tag-4">MICROSERVICES ↗</div>
@@ -154,8 +154,8 @@ const App = () => {
               view my work ↓
             </button>
             <a 
-              href="/CV_Nilesh_Das_Java_Backend_3.7yrs_latest.pdf" 
-              download="CV_Nilesh_Das_Java_Backend_3.7yrs_latest.pdf" 
+              href="/CV_Nilesh_Das_Java_Backend_4.2yrs_latest.pdf" 
+              download="CV_Nilesh_Das_Java_Backend_4.2yrs_latest.pdf" 
               className="btn-outline" 
               style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
             >
@@ -191,7 +191,7 @@ const App = () => {
             <p>B.Sc. CGPA</p>
           </div>
           <div className="stat-box bottom-border">
-            <h3>3.7+</h3>
+            <h3>4.2+</h3>
             <p>YEARS EXP.</p>
           </div>
           <div className="stat-box right-border">
@@ -329,7 +329,7 @@ const App = () => {
             </div>
             <div className="achv-item">
               <div className="achv-info">
-                <h3>Elite NPTEL Certifications</h3>
+                <h3>Elite Certifications</h3>
                 <p>Earned official certifications in Cloud Computing and Distributed Systems, Management Information System, Industry 4.0 & IoT, and Problem Solving in C.</p>
               </div>
               <div className="achv-badge">IIT KANPUR / KGP</div>
