@@ -140,7 +140,7 @@ const App = () => {
           </p>
 
           <div className="tags-container">
-            <div className="sticker tag-1">4.2 YRS EXPERIENCE ↗</div>
+            <div className="sticker tag-1">3.8 YRS EXPERIENCE ↗</div>
             <div className="sticker tag-2">SPRING BOOT EXPERT ↗</div>
             <div className="sticker tag-3">KAFKA & REDIS SCALING</div>
             <div className="sticker tag-4">MICROSERVICES ↗</div>
@@ -154,8 +154,8 @@ const App = () => {
               view my work ↓
             </button>
             <a 
-              href="/CV_Nilesh_Das_Java_Backend_4.2yrs_latest.pdf" 
-              download="CV_Nilesh_Das_Java_Backend_4.2yrs_latest.pdf" 
+              href="/CV_Nilesh_Das_Java_Backend_3.8yrs_latest.pdf" 
+              download="CV_Nilesh_Das_Java_Backend_3.8yrs_latest.pdf" 
               className="btn-outline" 
               style={{ textDecoration: 'none', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}
             >
@@ -191,7 +191,7 @@ const App = () => {
             <p>B.Sc. CGPA</p>
           </div>
           <div className="stat-box bottom-border">
-            <h3>4.2+</h3>
+            <h3>3.8+</h3>
             <p>YEARS EXP.</p>
           </div>
           <div className="stat-box right-border">
