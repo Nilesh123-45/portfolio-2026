@@ -249,7 +249,14 @@ body {
 }
 
 .left-column { flex: 1.2; position: relative; min-width: 0; }
-.right-column { flex: 0.8; display: flex; justify-content: flex-end; min-width: 0; }
+.right-column {
+  flex: 0.8;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.35rem;
+  min-width: 0;
+}
 
 /* Typography */
 .hero-heading {
@@ -365,6 +372,9 @@ button,
 
 /* Profile Image */
 .image-container {
+  width: 100%;
+  max-width: 320px;
+  box-sizing: border-box;
   border: var(--border-thick);
   box-shadow: 12px 12px 0px var(--text-dark);
   background-color: #fff;
@@ -381,6 +391,64 @@ button,
   max-width: 320px;
   height: auto;
   display: block;
+}
+
+/* Compact Resume Card Below Portrait */
+.hero-cv-card {
+  width: 100%;
+  max-width: 320px;
+  box-sizing: border-box;
+  border: var(--border-thick);
+  padding: 0.9rem 1rem;
+  background-color: var(--card-bg);
+  box-shadow: 6px 6px 0px var(--text-dark);
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.hero-cv-card:hover {
+  border-color: var(--accent-red);
+  box-shadow:
+    8px 8px 0px var(--accent-red),
+    0 0 18px rgba(214, 51, 63, 0.16);
+  transform: translate(-2px, -2px);
+}
+
+.hero-cv-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+.hero-cv-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--accent-secondary);
+}
+
+.hero-cv-meta {
+  font-family: 'Space Mono', monospace;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+.hero-cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.hero-cv-btn {
+  flex: 1 1 115px;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.76rem;
+  white-space: nowrap;
 }
 
 .bottom-dashed-line {
@@ -1116,55 +1184,6 @@ button,
   text-transform: uppercase;
 }
 
-/* Resume Download Section */
-.resume-card {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 2rem;
-  border: var(--border-thick);
-  padding: 2rem;
-  background-color: var(--card-bg);
-  box-shadow: 4px 4px 0px var(--text-dark);
-  transition:
-    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 0.3s ease,
-    box-shadow 0.3s ease;
-}
-
-.resume-card:hover {
-  border-color: var(--accent-red);
-  box-shadow:
-    6px 6px 0px var(--accent-red),
-    0 0 20px rgba(214, 51, 63, 0.16);
-  transform: translate(-2px, -2px);
-}
-
-.resume-info {
-  max-width: 600px;
-}
-
-.resume-info .section-label {
-  display: inline-block;
-  margin-bottom: 0.45rem;
-}
-
-.resume-info h2 {
-  border-bottom: none;
-  padding-bottom: 0;
-  margin: 0 0 0.6rem 0;
-  font-size: 1.75rem;
-  text-transform: none;
-  letter-spacing: -0.5px;
-}
-
-.resume-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  flex-shrink: 0;
-}
-
 /* Dark Footer matching the image */
 .dark-footer {
   position: relative;
@@ -1612,14 +1631,6 @@ button,
   .skill-items {
     flex: none;
     width: 100%;
-  }
-
-  /* Resume Card Mobile Stack */
-  .resume-card {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 1.5rem;
-    gap: 1.5rem;
   }
 
   /* Project Grid Constraints */

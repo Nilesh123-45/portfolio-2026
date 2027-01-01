@@ -216,6 +216,29 @@ const App = () => {
           <div className="image-container">
             <img src="/profile.jpeg" alt="Nilesh Das" className="profile-pic" />
           </div>
+          <HoverCard className="hero-cv-card">
+            <div className="hero-cv-top">
+              <span className="hero-cv-label">CURRICULUM VITAE</span>
+              <span className="hero-cv-meta">2-PG PDF</span>
+            </div>
+            <div className="hero-cv-actions">
+              <a
+                href="/Nilesh_Das_Resume.pdf"
+                download="Nilesh_Das_Resume.pdf"
+                className="btn-solid hero-cv-btn"
+              >
+                download cv ↓
+              </a>
+              <a
+                href="/Nilesh_Das_Resume.pdf"
+                target="_blank"
+                rel="noreferrer"
+                className="btn-outline hero-cv-btn"
+              >
+                preview ↗
+              </a>
+            </div>
+          </HoverCard>
         </div>
       </main>
 
@@ -502,37 +525,6 @@ const App = () => {
               )}
             </HoverCard>
           ))}
-        </div>
-      </section>
-
-      <section id="resume" className="band-alt">
-        <div className="content-section">
-          <HoverCard className="resume-card">
-            <div className="resume-info">
-              <span className="section-label">CURRICULUM VITAE</span>
-              <h2>Download My Resume</h2>
-              <p className="project-desc">
-                4 years of Java, Spring Boot, Kafka &amp; Redis backend experience across telecom, retail, and hospitality platforms — concise 2-page PDF.
-              </p>
-            </div>
-            <div className="resume-actions">
-              <a
-                href="/Nilesh_Das_Resume.pdf"
-                download="Nilesh_Das_Resume.pdf"
-                className="btn-solid"
-              >
-                download resume ↓
-              </a>
-              <a
-                href="/Nilesh_Das_Resume.pdf"
-                target="_blank"
-                rel="noreferrer"
-                className="btn-outline"
-              >
-                preview pdf ↗
-              </a>
-            </div>
-          </HoverCard>
         </div>
       </section>
 
